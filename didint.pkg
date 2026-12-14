@@ -1,0 +1,6 @@
+v 3
+d didint - Stata implementation of spatial interference DiD
+d Version 1.0.1 by Chengsheng DONG. Requires Stata 18 or later.
+f didint.ado
+f didint.sthlp
+

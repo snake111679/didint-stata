@@ -1,0 +1,3 @@
+v 3
+d Stata implementation of didint
+p didint Doubly robust difference-in-differences with spatial interference

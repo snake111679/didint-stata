@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Please cite this Stata implementation, the original R package by Xiang Ao, and the relevant methodology by Ruonan Xu. See README.md for citations."
+type: software
+title: "didint for Stata: Difference-in-Differences with Spatial Interference"
+authors:
+  - family-names: DONG
+    given-names: Chengsheng
+version: "1.0.1"
+license: MIT
+repository-code: "https://github.com/snake111679/didint-stata"
+keywords:
+  - Stata
+  - difference-in-differences
+  - spatial interference
+  - causal inference
+references:
+  - type: software
+    title: "didint: Difference-in-Differences with Spatial Interference"
+    authors:
+      - family-names: Ao
+        given-names: Xiang
+    version: "0.0.1"
+    repository-code: "https://github.com/xiangao/didint"
+  - type: article
+    title: "Difference-in-differences with interference"
+    authors:
+      - family-names: Xu
+        given-names: Ruonan
+    journal: "Journal of Econometrics"
+    year: 2026
+    doi: "10.1016/j.jeconom.2026.106304"
+  - type: article
+    title: "Dynamic Difference-in-Differences with Interference"
+    authors:
+      - family-names: Xu
+        given-names: Ruonan
+    journal: "AEA Papers and Proceedings"
+    year: 2026
+    volume: 116
+    start: 58
+    end: 63
+    doi: "10.1257/pandp.20261108"
