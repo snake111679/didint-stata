@@ -1,5 +1,7 @@
 v 3
 d didint - Stata implementation of spatial interference DiD
+d Port of Xiang Ao's didint for R (https://xiangao.github.io/didint/).
+d Methods by Ruonan Xu (2026), doi:10.1016/j.jeconom.2026.106304 and doi:10.1257/pandp.20261108.
 d Version 1.0.1 by Chengsheng DONG. Requires Stata 18 or later.
 f didint.ado
 f didint.sthlp

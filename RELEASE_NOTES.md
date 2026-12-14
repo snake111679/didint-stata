@@ -1,11 +1,11 @@
 ## didint for Stata v1.0.1
 
-Chengsheng DONG's Stata/Mata port of [Xiang Ao's R package](https://xiangao.github.io/didint/) implements Ruonan Xu's doubly robust estimators for two-period, common-adoption dynamic and staggered-adoption designs.
+Chengsheng DONG's independent Stata/Mata port of [Xiang Ao's didint for R](https://xiangao.github.io/didint/) implements Ruonan Xu's doubly robust estimators for [two-period designs](https://doi.org/10.1016/j.jeconom.2026.106304) and [dynamic and staggered adoption](https://doi.org/10.1257/pandp.20261108).
 
 - Estimate direct effects at a specified exposure level and export influence functions.
 - Compute cell-level Bartlett spatial standard errors with spherical or projected distances. Aggregates use unit-aligned influence functions with independence across units.
 - Version 1.0.1 aligns the spherical radius with conleyreg 0.1.9 and adds the `planar` option for longitude and latitude.
-- Includes simulated data and 19 numerical checks run with Stata/MP 19. Requires Stata 18 or later.
+- Requires Stata 18 or later. Verified with Stata/MP 19.
 
 ### Install this release
 

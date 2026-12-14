@@ -1,7 +1,7 @@
 {smcl}
 {title:didint — 空间干扰下的双重稳健双重差分}
 
-{p 4 4 2}参照 Xiang Ao 的 {browse "https://xiangao.github.io/didint/":didint 0.0.1} 实现。Stata 18 及以上，无外部运行依赖。
+{p 4 4 2}本命令由 Chengsheng DONG 根据 Xiang Ao 的 {browse "https://xiangao.github.io/didint/":R 包 didint 0.0.1} 移植，实现 Ruonan Xu 的{browse "https://doi.org/10.1016/j.jeconom.2026.106304":两期估计方法}和{browse "https://doi.org/10.1257/pandp.20261108":动态与分批处理估计方法}。适用于 Stata 18 及以上，无外部运行依赖。
 
 {title:两期或共同处理时点，宽表}
 
@@ -24,12 +24,6 @@
 {p 4 8 2}{cmd:coords(}{it:lon lat}{cmd:) cutoff(}{it:d}{cmd:)} 分期结果采用 Bartlett 空间核。默认经度在前、纬度在后，度数制，球面距离以公里计。球面半径 6371.01 公里。加 {cmd:planar} 时仍输入经纬度，以筛选后样本外接矩形的球面质心为中心做等距方位投影，阈值为公里，对应 R 的 dist_fn="euclidean"。跨度大或跨日期变更线请用默认球面模式。加 {cmd:euclidean} 时直接按已投影平面坐标单位计算，与 {cmd:planar} 互斥。默认使用独立单位影响函数标准误。按上游实现，动态与分批汇总均按单位对齐影响函数后计算独立单位标准误。
 
 {p 4 8 2}{cmd:level(}{it:#}{cmd:)} 置信水平，默认沿用 Stata 设置。{cmd:noaggregate} 仅返回单元结果。{cmd:influence(}{it:stub}{cmd:)} 生成 stub1、stub2 等变量，按 r(cells) 行序保存中心化影响函数。长表只在相应当期行记录，未纳入的单位为缺失。
-
-{title:示例}
-
-{phang2}{cmd:. didint y1, pre(y0) treat(w) exposure(g) g(1) covariates(x z)}{p_end}
-{phang2}{cmd:. didint y1 y2, pre(y0) treat(w) exposure(g) g(0) trim(.01)}{p_end}
-{phang2}{cmd:. didint y, id(id) time(t) cohort(cc) exposure(G) g(1) covariates(x z)}{p_end}
 
 {title:返回值}
 
